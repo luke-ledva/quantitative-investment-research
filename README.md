@@ -172,7 +172,7 @@ make test       # 36 tests; real-data tests skip if data/ is absent
 make results    # downloads data, runs everything (~5 s), writes results/ and reports/
 ```
 
-Without `make`: `pip install -r requirements.txt && pip install -e . --no-deps && pytest && python scripts/run_all.py`.
+Without `make`: `pip install --upgrade pip && pip install -r requirements.txt && pip install -e . --no-deps && pytest && python scripts/run_all.py`.
 
 ## Repository layout
 
