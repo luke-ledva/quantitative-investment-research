@@ -1,0 +1,37 @@
+{
+  "ff3": {
+    "crsp_vintage": "202609",
+    "downloaded_utc": "2026-11-09T05:34:58Z",
+    "file": "F-F_Research_Data_Factors_CSV.zip",
+    "sha256": "b03d39e4bb253dda0f14893db3b78e64b40b8d6549a0fc0fd4111dae84c98618",
+    "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Research_Data_Factors_CSV.zip"
+  },
+  "ind10": {
+    "crsp_vintage": "202609",
+    "downloaded_utc": "2026-11-09T05:34:58Z",
+    "file": "10_Industry_Portfolios_CSV.zip",
+    "sha256": "cee051709825e60cc38f2aff01c2dec52265aa7ea4a1fefa023a2c8114a5166e",
+    "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/10_Industry_Portfolios_CSV.zip"
+  },
+  "ind30": {
+    "crsp_vintage": "202609",
+    "downloaded_utc": "2026-11-09T05:34:58Z",
+    "file": "30_Industry_Portfolios_CSV.zip",
+    "sha256": "0d98de64bf37979080834b4d6809fee9b7882f64d823f3881d61593241633c11",
+    "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/30_Industry_Portfolios_CSV.zip"
+  },
+  "ind49": {
+    "crsp_vintage": "202609",
+    "downloaded_utc": "2026-11-09T05:34:58Z",
+    "file": "49_Industry_Portfolios_CSV.zip",
+    "sha256": "d1a3b0b9896e1e633ed2aa85e24ca144d7998f8ab2ff344e2379383ebeb7b836",
+    "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/49_Industry_Portfolios_CSV.zip"
+  },
+  "mom": {
+    "crsp_vintage": "202609",
+    "downloaded_utc": "2026-11-09T05:34:58Z",
+    "file": "F-F_Momentum_Factor_CSV.zip",
+    "sha256": "27ed60e5b2caa9ea334a261cddfa864a9926f6bf45e9677c95dfd835c5abb315",
+    "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Momentum_Factor_CSV.zip"
+  }
+}

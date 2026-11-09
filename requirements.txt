@@ -1,0 +1,10 @@
+# Exact versions used to produce the committed results (Python 3.9, macOS arm64).
+# numpy is pinned to 1.26.x: numpy 2.0.x emits spurious matmul RuntimeWarnings
+# with Apple's Accelerate BLAS (results are unaffected, but the noise hides real warnings).
+numpy==1.26.4
+pandas==2.2.3
+scipy==1.13.1
+scikit-learn==1.6.1
+matplotlib==3.9.4
+requests==2.32.5
+pytest==8.4.2

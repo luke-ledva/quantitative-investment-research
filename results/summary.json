@@ -1,0 +1,197 @@
+{
+  "data": {
+    "industries_start": "1926-07",
+    "industries_end": "2026-09",
+    "crsp_vintage": "202609"
+  },
+  "eda": {
+    "median_pairwise_corr": 0.6556023888201701,
+    "missing_values": 0
+  },
+  "bootstrap": {
+    "full": {
+      "sharpe": 0.4060836468497549,
+      "ci_low": 0.19127020257905408,
+      "ci_high": 0.644726666608579,
+      "p_sharpe_le_0": 0.0
+    },
+    "in_sample": {
+      "sharpe": 0.4445859270411405,
+      "ci_low": 0.14452293499965504,
+      "ci_high": 0.7820100026075659,
+      "p_sharpe_le_0": 0.0014
+    },
+    "out_of_sample": {
+      "sharpe": 0.3542975808591507,
+      "ci_low": 0.0353408906786982,
+      "ci_high": 0.6930258122001296,
+      "p_sharpe_le_0": 0.014
+    }
+  },
+  "worst_months": [
+    {
+      "month": "1932-08",
+      "strategy": -0.4841983522808433,
+      "market_excess": 0.3712
+    },
+    {
+      "month": "1932-07",
+      "strategy": -0.3393128098649591,
+      "market_excess": 0.3361
+    },
+    {
+      "month": "2009-04",
+      "strategy": -0.326130347129506,
+      "market_excess": 0.1017
+    },
+    {
+      "month": "1938-06",
+      "strategy": -0.2150429443088529,
+      "market_excess": 0.2389
+    },
+    {
+      "month": "1935-07",
+      "strategy": -0.20653358568855754,
+      "market_excess": 0.0754
+    },
+    {
+      "month": "2001-01",
+      "strategy": -0.17171208003187108,
+      "market_excess": 0.0325
+    }
+  ],
+  "overfitting": {
+    "n_configs": 144,
+    "is_best": "L12-S0-q0.3-K1",
+    "is_best_is_sharpe": 0.5794596143502306,
+    "is_best_oos_sharpe": 0.419181347922013,
+    "canonical_is_sharpe": 0.4445859270411405,
+    "canonical_oos_sharpe": 0.3542975808591507,
+    "spearman_is_oos": 0.867627200385821,
+    "spearman_p": 6.237753519302132e-45,
+    "dsr_is_best": 0.9174292062009224,
+    "psr_canonical_is_vs_0": 0.9979120362007545,
+    "share_configs_oos_sharpe_positive": 0.9513888888888888,
+    "share_configs_is_sharpe_positive": 0.9722222222222222,
+    "oos_rank_of_is_best": 1
+  },
+  "walk_forward": {
+    "start": "1951-10",
+    "end": "2026-09",
+    "wf_sharpe": 0.5147595865170851,
+    "canonical_sharpe_same_period": 0.4780375712853303,
+    "wf_sharpe_oos": 0.419181347922013,
+    "canonical_sharpe_oos": 0.3542975808591507,
+    "wf_ann_mean": 0.05968611198651172,
+    "canonical_ann_mean_same_period": 0.0720236931365309,
+    "diff_t_stat": -1.7149235541081924,
+    "n_distinct_choices": 4
+  },
+  "ml": {
+    "start": "1947-02",
+    "ridge_sharpe": 0.6015839138547483,
+    "canonical_sharpe_same_period": 0.48107303289124703,
+    "ridge_sharpe_oos": 0.45057572047031924,
+    "canonical_sharpe_oos": 0.3542975808591507,
+    "ridge_turnover": 2.0214022761582107,
+    "canonical_turnover": 0.9770819104373589,
+    "ridge_ann_mean": 0.07448250323003452,
+    "canonical_ann_mean_same_period": 0.07094539157554448,
+    "diff_t_stat": 0.29784198252840494,
+    "mean_coefs": {
+      "rev_1_0": 0.0018429366935003026,
+      "mom_3_1": -0.00017161179328369593,
+      "mom_6_1": -0.001384822094032689,
+      "mom_12_1": 0.003348627019731945,
+      "mom_24_12": -0.0013897717489106715
+    }
+  },
+  "tsmom": {
+    "minus_always_long_ann_mean": -0.015164044004459688,
+    "minus_always_long_t": -1.3359402778335578,
+    "pooled_signed_return_t": 4.1943611775232315,
+    "pooled_p": 2.9416002839015163e-05,
+    "alpha_capm_ann": 0.030707639701891574,
+    "alpha_capm_t": 3.7240380282872043,
+    "beta_capm": -0.00538223976660996
+  },
+  "robustness": {
+    "ex_january_sharpe": 0.447140811013213,
+    "january_mean_monthly": -0.0006275238083613769,
+    "january_t": -0.1505596642953325,
+    "bear_intercept_monthly": 0.007468156458733842,
+    "bear_coef_monthly": -0.012928501670234264,
+    "bear_coef_t": -2.325849805231217,
+    "bear_share_of_months": 0.16036943744752308,
+    "corr_with_umd": 0.7902497668227136,
+    "breakeven_cost_bps_full": 65.84546422513466,
+    "breakeven_cost_bps_oos": 62.32564735661871,
+    "avg_monthly_turnover": 0.9770819104373589
+  },
+  "hypotheses": {
+    "H1_fama_macbeth": [
+      {
+        "sample": "full",
+        "months": 1191,
+        "slope_monthly": 0.0023486863145881624,
+        "t_stat": 5.1404581361150985,
+        "p_value": 3.2013913153869716e-07
+      },
+      {
+        "sample": "in_sample",
+        "months": 750,
+        "slope_monthly": 0.0024806871319305525,
+        "t_stat": 4.57544700040411,
+        "p_value": 5.560735576284366e-06
+      },
+      {
+        "sample": "out_of_sample",
+        "months": 441,
+        "slope_monthly": 0.002124195128631711,
+        "t_stat": 2.5894740814086,
+        "p_value": 0.009930912119594888
+      }
+    ],
+    "H2_mean_return": [
+      {
+        "sample": "full",
+        "months": 1191,
+        "mean_monthly": 0.005456559287435575,
+        "t_stat": 3.921484220212281,
+        "p_value": 9.303140944465153e-05,
+        "nw_lags": 6
+      },
+      {
+        "sample": "in_sample",
+        "months": 750,
+        "mean_monthly": 0.00556147074460801,
+        "t_stat": 3.4191846603055485,
+        "p_value": 0.0006620792975336621,
+        "nw_lags": 6
+      },
+      {
+        "sample": "out_of_sample",
+        "months": 441,
+        "mean_monthly": 0.005278138441904233,
+        "t_stat": 2.0815267299800455,
+        "p_value": 0.03796326821033998,
+        "nw_lags": 5
+      }
+    ]
+  },
+  "quintile_hml": {
+    "full": {
+      "ann_mean": 0.07720369437447523,
+      "t": 4.6447283878976835
+    },
+    "in_sample": {
+      "ann_mean": 0.07823946666666667,
+      "t": 4.033419868927932
+    },
+    "out_of_sample": {
+      "ann_mean": 0.0754421768707483,
+      "t": 2.4850377190228943
+    }
+  },
+  "runtime_seconds": 3.6
+}
